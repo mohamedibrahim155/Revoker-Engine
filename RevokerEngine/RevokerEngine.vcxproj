@@ -22,9 +22,9 @@
     <VCProjectVersion>17.0</VCProjectVersion>
     <Keyword>Win32Proj</Keyword>
     <ProjectGuid>{c65d6234-3971-4803-b746-e75e47b920d8}</ProjectGuid>
-    <RootNamespace>Project1</RootNamespace>
+    <RootNamespace>RevokerEngine</RootNamespace>
     <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
-    <ProjectName>GameJam</ProjectName>
+    <ProjectName>RevokerEngine</ProjectName>
   </PropertyGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
@@ -72,10 +72,10 @@
   </ImportGroup>
   <PropertyGroup Label="UserMacros" />
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
-    <IncludePath>$(SolutionDir)Dependencies\glad\include;$(SolutionDir)Project1\Extern\imGui;$(SolutionDir)Dependencies\PhysX\include;$(SolutionDir)Dependencies\fmod\include</IncludePath>
+    <IncludePath>$(SolutionDir)Dependencies\glad\include;$(ProjectDir)Extern\imGui;$(SolutionDir)Dependencies\PhysX\include;$(SolutionDir)Dependencies\fmod\include</IncludePath>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
-    <IncludePath>$(SolutionDir)Dependencies\glad\include;$(SolutionDir)Project1\Extern\imGui;$(SolutionDir)Dependencies\PhysX\include;$(SolutionDir)Dependencies\fmod\include</IncludePath>
+    <IncludePath>$(SolutionDir)Dependencies\glad\include;$(ProjectDir)Extern\imGui;$(SolutionDir)Dependencies\PhysX\include;$(SolutionDir)Dependencies\fmod\include</IncludePath>
   </PropertyGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
     <ClCompile>
